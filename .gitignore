@@ -8,3 +8,6 @@ __pycache__/
 *.sqlite
 *.sqlite3
 .streamlit/secrets.toml
+storage/*.log
+storage/*runtime_state*.json
+streamlit_legacy.zip
